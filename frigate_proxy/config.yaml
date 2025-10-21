@@ -1,8 +1,8 @@
-name: Frigate Proxy
-version: 1.6
+name: Frigate Proxy (no certs)
+version: 1.6.99
 panel_icon: "mdi:cctv"
 panel_title: Frigate
-slug: frigate-proxy
+slug: frigate-proxy-nocerts
 description: Proxy addon for Frigate
 url: "https://github.com/blakeblackshear/frigate"
 startup: application
